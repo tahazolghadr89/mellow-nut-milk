@@ -13,7 +13,7 @@ An interactive product showcase landing page for **Mellow**, a plant-based nut m
 
 ## Tech Stack
 
-- [React 19](https://react.dev/)
+- [React 18](https://react.dev/)
 - [Vite 6](https://vite.dev/)
 - [Tailwind CSS 3](https://tailwindcss.com/)
 - [Framer Motion 12](https://www.framer.com/motion/)
